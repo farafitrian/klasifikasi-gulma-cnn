@@ -94,37 +94,6 @@ Hasil tersebut menunjukkan bahwa peningkatan kontras dapat memengaruhi performa 
 - Scikit-learn
 - SciPy
 
-## Struktur Repository
-
-```text
-proyek4-klasifikasi-gulma-cnn/
-│
-├── README.md
-├── Proyek_Viskom_Kelompok_9_P2.ipynb
-├── subset_900.csv
-├── requirements.txt
-├── .gitignore
-│
-└── outputs/
-    ├── grafik_eda.png
-    ├── histogram_intensitas.png
-    ├── perbandingan_kontras.png
-    ├── confusion_matrix.png
-    ├── learning_curve.png
-    ├── perbandingan_metrik.png
-    └── hasil_per_run.csv
-```
-
-## Cara Menjalankan Notebook
-
-1. Buka notebook `Proyek_Viskom_Kelompok_9_P2.ipynb` menggunakan Google Colab.
-2. Siapkan file `subset_900.csv` dan dataset gambar `images.zip`.
-3. Pastikan lokasi file sesuai dengan konfigurasi path pada notebook.
-4. Aktifkan GPU pada Google Colab untuk membantu mempercepat proses pelatihan.
-5. Jalankan seluruh sel notebook dari awal hingga akhir.
-
-Pastikan seluruh kebutuhan dataset dan library sudah tersedia sebelum menjalankan eksperimen.
-
 ## Anggota Kelompok
 
 1. Syalwa Syaidah (M0405241019)
