@@ -81,7 +81,7 @@ Histogram Equalization (HE) menghasilkan performa klasifikasi terbaik pada ekspe
 
 Hasil tersebut menunjukkan bahwa peningkatan kontras dapat memengaruhi performa CNN, tetapi tidak semua metode memberikan peningkatan yang sama.
 
-## Teknologi yang Digunakan
+## Teknologi
 
 - Python
 - Google Colab
@@ -101,8 +101,6 @@ Hasil tersebut menunjukkan bahwa peningkatan kontras dapat memengaruhi performa 
 3. Arifah Talitha Zahra (M0405241026)
 4. Ghafara Putri Fitrian (M0405241050)
 5. Chelsea Mayren Natashya (M0405241058)
-
-## Informasi Mata Kuliah
 
 **Mata Kuliah:** KEB1412 – Visi Komputer  
 **Institusi:** IPB University  
