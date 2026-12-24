@@ -39,8 +39,6 @@ Pembagian dataset dilakukan berdasarkan sesi pengambilan gambar (*session*) deng
 - Publikasi: Olsen et al. (2019)
 - Repository: https://github.com/AlexOlsen/DeepWeeds
 
-File gambar `images.zip` tidak disertakan dalam repository ini karena ukurannya cukup besar. Pengguna perlu menyiapkan dataset gambar secara terpisah sebelum menjalankan notebook.
-
 ## Metode Eksperimen
 
 Penelitian menggunakan tiga skenario eksperimen:
